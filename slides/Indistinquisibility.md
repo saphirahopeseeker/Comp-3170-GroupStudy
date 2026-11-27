@@ -4,6 +4,7 @@ title: "Indistinquisibility Argument"
 
 # Comp 3170 Study
 
+## Indistinquishability Argument
 By Cubes Endurance
 
 ---
